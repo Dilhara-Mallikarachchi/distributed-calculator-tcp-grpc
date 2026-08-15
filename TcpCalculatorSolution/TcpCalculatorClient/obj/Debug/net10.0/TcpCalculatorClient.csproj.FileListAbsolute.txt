@@ -1,0 +1,14 @@
+D:\KDU\sem_6\PDS\DistributedCalculator\TcpCalculatorSolution\TcpCalculatorClient\bin\Debug\net10.0\TcpCalculatorClient.exe
+D:\KDU\sem_6\PDS\DistributedCalculator\TcpCalculatorSolution\TcpCalculatorClient\bin\Debug\net10.0\TcpCalculatorClient.deps.json
+D:\KDU\sem_6\PDS\DistributedCalculator\TcpCalculatorSolution\TcpCalculatorClient\bin\Debug\net10.0\TcpCalculatorClient.runtimeconfig.json
+D:\KDU\sem_6\PDS\DistributedCalculator\TcpCalculatorSolution\TcpCalculatorClient\bin\Debug\net10.0\TcpCalculatorClient.dll
+D:\KDU\sem_6\PDS\DistributedCalculator\TcpCalculatorSolution\TcpCalculatorClient\bin\Debug\net10.0\TcpCalculatorClient.pdb
+D:\KDU\sem_6\PDS\DistributedCalculator\TcpCalculatorSolution\TcpCalculatorClient\obj\Debug\net10.0\TcpCalculatorClient.GeneratedMSBuildEditorConfig.editorconfig
+D:\KDU\sem_6\PDS\DistributedCalculator\TcpCalculatorSolution\TcpCalculatorClient\obj\Debug\net10.0\TcpCalculatorClient.AssemblyInfoInputs.cache
+D:\KDU\sem_6\PDS\DistributedCalculator\TcpCalculatorSolution\TcpCalculatorClient\obj\Debug\net10.0\TcpCalculatorClient.AssemblyInfo.cs
+D:\KDU\sem_6\PDS\DistributedCalculator\TcpCalculatorSolution\TcpCalculatorClient\obj\Debug\net10.0\TcpCalculatorClient.csproj.CoreCompileInputs.cache
+D:\KDU\sem_6\PDS\DistributedCalculator\TcpCalculatorSolution\TcpCalculatorClient\obj\Debug\net10.0\TcpCalculatorClient.dll
+D:\KDU\sem_6\PDS\DistributedCalculator\TcpCalculatorSolution\TcpCalculatorClient\obj\Debug\net10.0\refint\TcpCalculatorClient.dll
+D:\KDU\sem_6\PDS\DistributedCalculator\TcpCalculatorSolution\TcpCalculatorClient\obj\Debug\net10.0\TcpCalculatorClient.pdb
+D:\KDU\sem_6\PDS\DistributedCalculator\TcpCalculatorSolution\TcpCalculatorClient\obj\Debug\net10.0\TcpCalculatorClient.genruntimeconfig.cache
+D:\KDU\sem_6\PDS\DistributedCalculator\TcpCalculatorSolution\TcpCalculatorClient\obj\Debug\net10.0\ref\TcpCalculatorClient.dll
